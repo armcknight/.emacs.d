@@ -30,6 +30,7 @@
 (load-file "~/.emacs.d/functions/personal_repos.el")
 (load-file "~/.emacs.d/functions/snippets.el")
 (load-file "~/.emacs.d/functions/text_transformation.el")
+(load-file "~/.emacs.d/functions/website.el")
 
 ; use different file for Custom injections instead of this one
 (setq custom-file "~/.emacs.d/custom.el")
