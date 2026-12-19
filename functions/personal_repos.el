@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ; navigation to frequently used repos, under repo structure created by armcknight/forgery
 
 (defun goto-personal-website ()

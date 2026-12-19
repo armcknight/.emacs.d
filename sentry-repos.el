@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ; navigation to frequently used repos, under repo structure created by armcknight/forgery
 ; all keybindings follow the pattern C-c C-g X ("custom goto"), where X is the first letter of the
 ; repo name that can distinguish it. for sentry-cocoa, X is c, for sentry-docs, X is d, etc

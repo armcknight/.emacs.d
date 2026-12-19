@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ; custom keybindings, including those to custom functions from emacs.d/functions.el
 
 (global-set-key "\C-ce" 'eshell)

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ; configure look and feel
 
 (show-paren-mode 1)

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;
 ; quick editing of config files
 ;

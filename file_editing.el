@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ; tabs to 4 spaces
 (setq-default indent-tabs-mode nil)
 (setq-default tab-width 4)
